@@ -1,4 +1,4 @@
-# RISC8
+# 8-Bit RISC-V Inspired CPU
 
 ## Features 
 - Assembler for 16-bit instructions
