@@ -1,4 +1,4 @@
-# 8-Bit RISC-V Inspired CPU
+# 8-Bit Harvard Architecture CPU
 
 ## Features 
 - Assembler for 16-bit instructions
